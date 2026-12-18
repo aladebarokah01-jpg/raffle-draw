@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emerald Raffle Draw</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <header>
+        <h2>✦ Emerald Draw</h2>
+        <p>Your lucky moment starts here.</p>
+    </header>
+
+    <main>
+        <section class="container">
+            <h1>Let's Pick a Winner!</h1>
+            <p>Add participants and let the excitement begin.</p>
+
+            <form id="participant-form">
+                <input type="text" id="participant-name"
+                    placeholder="Enter participant's name">
+                <button type="submit">Add Name</button>
+            </form>
+
+            <h3>Participants</h3>
+            <ul id="participant-list"></ul>
+
+            <button id="draw-button" class="draw-button">
+                ✦ PICK A WINNER
+            </button>
+
+            <div class="winner-box">
+                <p>OUR LUCKY WINNER</p>
+                <h2 id="winner-name">Waiting for the draw...</h2>
+            </div>
+
+            <h3>Previous Winners</h3>
+            <ul id="winner-list"></ul>
+
+            <button id="reset-button" class="reset-button">
+                Reset Raffle
+            </button>
+        </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
